@@ -1,0 +1,24 @@
+.section { position: relative; padding: 60px var(--pad) 56px; background: var(--cream-2); overflow: hidden; text-align: center; }
+.bg {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 50% at 90% 85%, rgba(242,191,200,0.25), transparent 55%),
+    radial-gradient(ellipse 55% 45% at 10% 15%, rgba(242,191,200,0.2), transparent 50%);
+}
+.inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.kicker { font-family: var(--f-serif); font-size: 11px; letter-spacing: 0.38em; text-transform: uppercase; color: var(--rose); }
+:global(body.lang-mr) .kicker { letter-spacing: 0.08em; text-transform: none; font-size: 13px; }
+.hall { font-family: var(--f-serif); font-weight: 700; font-size: clamp(18px,5vw,24px); letter-spacing: 0.04em; color: var(--text); line-height: 1.25; max-width: 28ch; }
+:global(body.lang-mr) .hall { font-family: var(--f-deva); font-weight: 700; letter-spacing: 0; }
+.orn { display: flex; align-items: center; gap: 12px; width: 180px; color: var(--gold); }
+.ornLine { flex: 1; height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); }
+.ornFlower { font-size: 12px; opacity: 0.75; }
+.address { font-style: normal; font-family: var(--f-serif); font-size: clamp(14px,3.6vw,16px); color: var(--text-2); line-height: 1.8; display: flex; flex-direction: column; gap: 2px; }
+:global(body.lang-mr) .address { font-family: var(--f-deva); font-size: clamp(14px,3.6vw,16px); letter-spacing: 0; }
+.mapWrap { width: 100%; max-width: 400px; aspect-ratio: 16/10; border-radius: 12px; overflow: hidden; border: 1px solid rgba(201,168,108,0.28); display: flex; align-items: center; justify-content: center; background: var(--cream-3); margin-top: 4px; }
+.mapFrame { width: 100%; height: 100%; border: none; }
+.mapBtn { display: flex; align-items: center; gap: 8px; font-family: var(--f-serif); font-size: 14px; letter-spacing: 0.08em; color: var(--text-2); padding: 14px 24px; border-radius: 8px; background: rgba(201,168,108,0.12); border: 1px solid rgba(201,168,108,0.3); transition: background 0.2s; }
+.mapBtn:hover, .mapBtn:focus-visible { background: rgba(201,168,108,0.22); }
+.mapBtnIcon { font-size: 18px; }
+.mapsLink { font-family: var(--f-serif); font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rose); text-decoration: underline; text-underline-offset: 4px; transition: opacity 0.2s; }
+.mapsLink:hover { opacity: 0.75; }

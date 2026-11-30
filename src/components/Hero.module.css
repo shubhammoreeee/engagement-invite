@@ -1,0 +1,39 @@
+.hero {
+  position: relative; min-height: 100dvh;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden; padding: 90px var(--pad) 70px; background: var(--cream);
+}
+.bg {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 85% 55% at 10% 75%, rgba(242,191,200,0.5), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 92% 15%, rgba(242,191,200,0.32), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 50% 90%, rgba(232,160,176,0.18), transparent 50%);
+}
+.inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; width: 100%; }
+.blessing { font-family: var(--f-serif); font-size: 15px; letter-spacing: 0.06em; color: var(--text-2); }
+.intro { font-family: var(--f-serif); font-size: clamp(11px,3.2vw,13px); letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-2); line-height: 1.6; max-width: 32ch; }
+:global(body.lang-mr) .intro { letter-spacing: 0.03em; text-transform: none; font-size: clamp(13px,3.5vw,15px); }
+
+.divider { display: flex; align-items: center; gap: 12px; width: 100%; max-width: 220px; color: var(--gold); margin: 2px 0; }
+.divLine { flex: 1; height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); }
+.divLotus { font-size: 14px; opacity: 0.75; }
+
+.names {
+  display: flex; flex-direction: column; align-items: center; gap: 0;
+  font-family: var(--f-serif); font-weight: 700; font-style: italic;
+  font-size: clamp(54px,15vw,90px); line-height: 1.0;
+  letter-spacing: -0.01em; color: var(--text);
+}
+:global(body.lang-mr) .names { font-family: var(--f-deva); font-weight: 700; font-style: normal; font-size: clamp(52px,14vw,86px); }
+.name { display: block; }
+.joiner {
+  display: block; font-family: var(--f-script); font-weight: 400; font-style: normal;
+  font-size: clamp(32px,8vw,54px); color: var(--gold); line-height: 1.1; margin: 4px 0;
+}
+:global(body.lang-mr) .joiner { font-family: var(--f-serif); font-size: clamp(28px,7vw,46px); }
+
+.inviteLine { font-size: clamp(11px,3.2vw,13px); letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-2); max-width: 36ch; line-height: 1.65; margin-top: 8px; }
+:global(body.lang-mr) .inviteLine { letter-spacing: 0.03em; text-transform: none; font-size: clamp(13px,3.5vw,15px); }
+
+.cue { margin-top: 24px; font-size: 20px; color: var(--gold); }

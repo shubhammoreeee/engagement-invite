@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4D98E"/>
+      <stop offset="50%" stop-color="#D8BC8A"/>
+      <stop offset="100%" stop-color="#A8865A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7E9B8"/>
+      <stop offset="100%" stop-color="#C9A65A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crown / Mukut -->
+  <path d="M60 2 L50 18 L40 10 L45 24 L35 20 L42 34 L78 34 L85 20 L75 24 L80 10 L70 18 Z" fill="url(#g1)" opacity="0.95"/>
+  <!-- Crown center jewel -->
+  <ellipse cx="60" cy="22" rx="5" ry="6" fill="url(#g2)"/>
+  <!-- Crown side petals -->
+  <ellipse cx="45" cy="26" rx="3.5" ry="4" fill="url(#g2)" opacity="0.85"/>
+  <ellipse cx="75" cy="26" rx="3.5" ry="4" fill="url(#g2)" opacity="0.85"/>
+
+  <!-- Large elephant ears -->
+  <ellipse cx="22" cy="68" rx="20" ry="30" fill="url(#g1)" opacity="0.9"/>
+  <ellipse cx="98" cy="68" rx="20" ry="30" fill="url(#g1)" opacity="0.9"/>
+  <!-- Inner ear shading -->
+  <ellipse cx="22" cy="68" rx="13" ry="20" fill="url(#g2)" opacity="0.5"/>
+  <ellipse cx="98" cy="68" rx="13" ry="20" fill="url(#g2)" opacity="0.5"/>
+
+  <!-- Head / round face -->
+  <ellipse cx="60" cy="68" rx="34" ry="38" fill="url(#g1)"/>
+
+  <!-- Eyes -->
+  <ellipse cx="47" cy="62" rx="5.5" ry="6" fill="#1a0f00" opacity="0.9"/>
+  <ellipse cx="73" cy="62" rx="5.5" ry="6" fill="#1a0f00" opacity="0.9"/>
+  <!-- Eye shine -->
+  <circle cx="49" cy="60" r="1.8" fill="white" opacity="0.9"/>
+  <circle cx="75" cy="60" r="1.8" fill="white" opacity="0.9"/>
+
+  <!-- Third eye / tilak -->
+  <ellipse cx="60" cy="54" rx="3" ry="2.5" fill="#A8865A"/>
+  <ellipse cx="60" cy="54" rx="1.5" ry="1.2" fill="#F7E9B8"/>
+
+  <!-- Eyebrows -->
+  <path d="M41 56 Q47 52 54 55" stroke="#7A5A30" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M66 55 Q73 52 79 56" stroke="#7A5A30" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Trunk curling right (auspicious) -->
+  <path d="M54 78 Q48 90 44 100 Q42 110 50 112 Q58 114 62 108 Q66 102 70 100" 
+        stroke="url(#g1)" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M54 78 Q48 90 44 100 Q42 110 50 112 Q58 114 62 108 Q66 102 70 100" 
+        stroke="url(#g2)" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+  <!-- Modak sweet at trunk tip -->
+  <ellipse cx="71" cy="100" rx="8" ry="7" fill="url(#g2)"/>
+  <ellipse cx="71" cy="98" rx="5" ry="4" fill="#F7E9B8" opacity="0.6"/>
+
+  <!-- Cheeks / chubby face dimples -->
+  <ellipse cx="34" cy="72" rx="8" ry="6" fill="#E8C87A" opacity="0.35"/>
+  <ellipse cx="86" cy="72" rx="8" ry="6" fill="#E8C87A" opacity="0.35"/>
+
+  <!-- Neck / body hint -->
+  <rect x="46" y="102" width="28" height="10" rx="5" fill="url(#g1)" opacity="0.6"/>
+
+  <!-- Om symbol below -->
+  <text x="60" y="130" text-anchor="middle" font-family="serif" font-size="18" fill="url(#g1)" opacity="0.9">ॐ</text>
+</svg>

@@ -1,0 +1,11 @@
+.wrap {
+  position: fixed; top: 14px; right: 14px; z-index: 90;
+  display: flex; align-items: center; gap: 6px;
+  background: rgba(250,245,238,0.88); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(201,168,108,0.35); border-radius: 999px; padding: 5px 14px;
+  box-shadow: 0 4px 16px rgba(60,56,40,0.10);
+}
+.btn { font-family: var(--f-serif); font-size: 13px; letter-spacing: 0.06em; color: var(--text-3); transition: color 0.2s; padding: 2px 4px; }
+.btn:hover { color: var(--text); }
+.active { color: var(--rose); font-weight: 600; }
+.sep { color: var(--text-3); font-size: 12px; }
