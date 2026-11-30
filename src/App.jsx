@@ -61,7 +61,8 @@ export default function App() {
       branding: { credit: false },
     };
 
-    window.DSI_MODE = { demo: true, base: "/invite-engagement/", site: "/invite-engagement/", template: "ringbox" };
+    const base = import.meta.env.BASE_URL;
+    window.DSI_MODE = { demo: true, base, site: base, template: "ringbox" };
 
     if (!window.DSIKit || !window.DSIWed) return;
 

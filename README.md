@@ -1,6 +1,6 @@
 # Abhishek & Ankita — Engagement Invitation (साखरपुडा) 💍
 
-A 1:1 pixel-and-behavior port of the reference invitation website into a modern Vite + React application, ready for immediate deployment on Vercel.
+A 1:1 pixel-and-behavior port of the reference invitation website into a modern Vite + React application, ready to deploy on Netlify or Vercel.
 
 ---
 
@@ -77,6 +77,10 @@ npm run preview
 ```
 
 ---
+
+## 🚀 How to Deploy to Netlify
+
+Use `npm run build` as the build command and `dist` as the publish directory. The invitation is served at the site root (`/`), so keep Vite's `base` set to `/`. The GitHub repository name does not belong in the asset URLs on Netlify.
 
 ## 🚀 How to Deploy to Vercel
 
